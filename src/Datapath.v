@@ -238,7 +238,7 @@ module Datapath (
         .clk             (clk),
         .mem_access_addr (alu_result),
         .mem_write_data  (reg_read_data_2),
-        .mem_write_en    (mem_write),
+        .mem_write_en    (real_mem_write),
         .mem_read        (mem_read),
         .mem_read_data   (mem_read_data)
     );

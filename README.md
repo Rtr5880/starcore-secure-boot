@@ -56,7 +56,6 @@ To run another scenario, edit these two lines in `src/Parameter.v`, then run `ma
 
 - XOR with a fixed key demonstrates the architecture. It is not secure encryption.
 - The scenarios set the mode at start-up. No test program switches it at runtime.
-- A store to `0xFFF0` also writes to data memory, because the write guard in `Datapath.v` (`real_mem_write`) is not connected to the memory.
 
 ## Team
 
