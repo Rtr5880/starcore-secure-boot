@@ -1,0 +1,4 @@
+build/
+waves/*
+!waves/.gitkeep
+*.vcd

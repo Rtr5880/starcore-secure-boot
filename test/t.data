@@ -1,0 +1,24 @@
+PC = is a register that hold the address of the next intruction to execute.
+pc[4:1] this convert byte address into INTRUCTION NUMBER
+PC always increments by 2
+
+
+We use pc[4:1] because the PC is byte-addressed, but instructions are 2 bytes, 
+so removing the lowest bit converts the address into the correct instruction index.
+
+Harvard architecture uses separate memories for instructions and data, allowing simultaneous access
+
+The GPR is a register file containing 8 registers, each 16 bits wide,
+ with two read ports for simultaneous operand access and one write port for storing results.
+
+
+ A reg becomes a flip-flop when used in a clocked always block,     always @(posedge clk)     “Only update when clock rises”
+ and combinational logic when used in an always @(*) block.                                   “Update immediately when inputs change”
+ 
+
+Every instruction has two parts:     [ opcode | rest of instruction ]
+The opcode is the part of an instruction that specifies which operation(e.g ADD → opcode) the CPU must perform.
+
+
+
+ 
